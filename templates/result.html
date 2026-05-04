@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Résultat - DeepFake Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="page">
+    <div class="card result-card">
+        <h1>Résultat de l'analyse</h1>
+
+        <img src="{{ url_for('static', filename=image_path) }}" alt="Image analysée" class="preview">
+
+        <h2 class="{% if raw_label == 'real' %}real{% else %}fake{% endif %}">
+            {{ label }}
+        </h2>
+
+        <p class="confidence">Confiance : {{ probability }}%</p>
+
+        <div class="progress">
+<div class="progress-bar" style="width: {{ probability }}%"></div>        </div>
+
+        <a href="{{ url_for('main.index') }}">
+            <button>Analyser une autre image</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

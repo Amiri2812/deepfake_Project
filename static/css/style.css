@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    min-height: 100vh;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 90%;
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+.subtitle {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.upload-form {
+    margin-top: 20px;
+}
+
+.upload-box {
+    display: block;
+    border: 2px dashed #60a5fa;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    color: #bfdbfe;
+}
+
+.upload-box input {
+    display: none;
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: #3b82f6;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.preview {
+    width: 280px;
+    max-width: 100%;
+    margin: 20px 0;
+    border-radius: 14px;
+}
+
+.real {
+    color: #22c55e;
+}
+
+.fake {
+    color: #ef4444;
+}
+
+.confidence {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.progress {
+    width: 100%;
+    height: 14px;
+    background: #334155;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #3b82f6;
+}
+
+.error-box {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fecaca;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}

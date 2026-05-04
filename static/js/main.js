@@ -1,0 +1,1 @@
+console.log("DeepFake Detector loaded");
